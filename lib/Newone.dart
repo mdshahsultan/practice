@@ -192,49 +192,73 @@ class Newone extends StatelessWidget {
 
       body: SingleChildScrollView(
         child: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Container(
-                height: 500, width: double.infinity,
-                color: Colors.green,
-              ),
-              Container(
-                height: 500, width: double.infinity,
-                color: Colors.blue,
-              ),
-              //google fonts uses formula
-              Text("Md Shah Sultan", style: GoogleFonts.poppins(
-                fontSize: 24,
-                fontWeight: FontWeight.w600,
-                ),),
-        
-              SizedBox(
-                height: 40,
-                width: double.infinity,
-                child: ElevatedButton(
-                    style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.blue,
-                        foregroundColor: Colors.white
+          child: Padding(
+            padding: const EdgeInsets.all(8.0),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                TextField(
+                  //fonts change korar jonno
+                  style: GoogleFonts.poppins(),
+                  //number,text, emailAddress etc use korte pari
+                  //phone er keyboard kon type hobe seta bolar jonno
+                  keyboardType: TextInputType.text,
+                  decoration: InputDecoration(
+                    //surute icon deyar jonno
+                    prefix: Icon(Icons.account_circle),
+                    //ses a icon deyar jonno
+                    suffixIcon: Icon(Icons.remove_red_eye),
+                    border: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(20),
+                      borderSide: BorderSide(width:5),
                     ),
-                    onPressed: (){},
-                    child: Text("Order")),
-        
-              ), //Button 1
-        
-              TextButton(onPressed: (){}, child: Text("Sign up")), //TextButton 2
-              OutlinedButton(onPressed: (){
-                Dialogbox(context);
-              }, child: Text("Yes")), //OutlinedButton 3
-        
-              InkWell(
-                splashColor: Colors.blue,
-                onTap: (){
+                    hintText: "Enter text or link here!",
+                    //labelText: "Enter text",
+                  ),
+                ),
+
+                // Container(
+                //   height: 500, width: double.infinity,
+                //   color: Colors.white,
+                // ),
+                //
+                // Container(
+                //   height: 500, width: double.infinity,
+                //   color: Colors.white,
+                // ),
+                //google fonts uses formula
+                Text("Md Shah Sultan", style: GoogleFonts.poppins(
+                  fontSize: 24,
+                  fontWeight: FontWeight.w600,
+                  ),),
+
+                SizedBox(
+                  height: 40,
+                  width: double.infinity,
+                  child: ElevatedButton(
+                      style: ElevatedButton.styleFrom(
+                          backgroundColor: Colors.blue,
+                          foregroundColor: Colors.white
+                      ),
+                      onPressed: (){},
+                      child: Text("Order")),
+
+                ), //Button 1
+
+                TextButton(onPressed: (){}, child: Text("Sign up")), //TextButton 2
+                OutlinedButton(onPressed: (){
                   Dialogbox(context);
-                },
-                child: Text("Hello"),
-              ),
-            ],
+                }, child: Text("Yes")), //OutlinedButton 3
+
+                InkWell(
+                  splashColor: Colors.blue,
+                  onTap: (){
+                    Dialogbox(context);
+                  },
+                  child: Text("Hello"),
+                ),
+              ],
+            ),
           ),
         ),
       ),
