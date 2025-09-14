@@ -15,6 +15,10 @@ class MyFirstApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+      //use for change theme design
+      // theme: ThemeData(
+      //   useMaterial3: true,
+      // ),
       home: Newone(),
     );
   }
