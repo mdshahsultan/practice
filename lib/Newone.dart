@@ -1,0 +1,245 @@
+import 'package:flutter/material.dart';
+
+class Newone extends StatelessWidget {
+  const Newone({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      endDrawer: Drawer(
+        child: ListView( //1. Drawer - child - listview - children
+          children: [
+            DrawerHeader(
+                margin: EdgeInsets.zero,
+                padding: EdgeInsets.only(top: 10),
+                child: Column( //2. DreaerHeader - Column - children
+                  children: [
+                    ClipRRect( //3 ClipRRect -
+                      borderRadius: BorderRadius.circular(500),
+                      child: Image.network("https://scontent.fdac41-1.fna.fbcdn.net/v/t39.30808-1/538967165_2222324954861049_2002380899027721304_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeEMOT1QoLDWea2yqvb4FnMwcqZWXvbl2bJyplZe9uXZss46mw1Zm8BctGgyC4flILFuxD7lZGC11JTtOQgTvSzq&_nc_ohc=5ogd_xpwt5YQ7kNvwHBVmkg&_nc_oc=AdkqAEoKfWbOqf_wrzs64XRgPQkP9Vl-KkjluTRB98lfB--3flXgixlkkk_QEHD9KV4&_nc_zt=24&_nc_ht=scontent.fdac41-1.fna&_nc_gid=59WOr4wnHrNpdOPo-LNG4A&oh=00_AfblyRH2b8UcVuvwIet83v7_qEOIP7xyv0mA2P7At1pl5A&oe=68CB7FB9",
+                        height: 100, errorBuilder: (_,__,___){
+                          return Icon(Icons.image, size: 90,color: Colors.blue);
+                        },),
+
+                    ),
+                    Text("Md. Shah Sultan Rubel", style: TextStyle(color: Colors.blue),),
+                    Text("(Apps Developer)", style: TextStyle(color: Colors.blue, fontSize: 14),),
+                  ],
+                )),
+
+            Column(
+              children: [
+                ListTile(
+                  tileColor: Colors.blue,
+
+                  onTap: (){
+                    Navigator.pop(context); //This function work for back purpose
+                  },
+                  leading: Icon(Icons.home, color: Colors.black,),
+                  title: Text("Home", style: TextStyle(color: Colors.black),),
+                  subtitle: Text("Details here", style: TextStyle(color: Colors.black),),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded, color: Colors.black,),
+                ),
+
+                ListTile(
+                  leading: Icon(Icons.shopping_cart_checkout),
+                  title: Text("Shopping Cart"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.browse_gallery,),
+                  title: Text("Browse Activity"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.data_exploration),
+                  title: Text("Data Check"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.share),
+                  title: Text("Share Anywhere"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.delete_forever),
+                  title: Text("Delete"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.logout),
+                  title: Text("Logout"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.home),
+                  title: Text("Home"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.home),
+                  title: Text("Home"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+              ],
+            )
+          ],
+        ),
+      ), //Right side
+      drawer: Drawer(
+        child: ListView( //1. Drawer - child - listview - children
+          children: [
+            DrawerHeader(
+                margin: EdgeInsets.zero,
+                padding: EdgeInsets.only(top: 10),
+                child: Column( //2. DreaerHeader - Column - children
+              children: [
+                ClipRRect( //3 ClipRRect - 
+                  borderRadius: BorderRadius.circular(500),
+                  child: Image.network("https://scontent.fdac41-1.fna.fbcdn.net/v/t39.30808-1/538967165_2222324954861049_2002380899027721304_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeEMOT1QoLDWea2yqvb4FnMwcqZWXvbl2bJyplZe9uXZss46mw1Zm8BctGgyC4flILFuxD7lZGC11JTtOQgTvSzq&_nc_ohc=5ogd_xpwt5YQ7kNvwHBVmkg&_nc_oc=AdkqAEoKfWbOqf_wrzs64XRgPQkP9Vl-KkjluTRB98lfB--3flXgixlkkk_QEHD9KV4&_nc_zt=24&_nc_ht=scontent.fdac41-1.fna&_nc_gid=59WOr4wnHrNpdOPo-LNG4A&oh=00_AfblyRH2b8UcVuvwIet83v7_qEOIP7xyv0mA2P7At1pl5A&oe=68CB7FB9",
+                  height: 100, errorBuilder: (_,__,___){
+                    return Icon(Icons.image, size: 90,color: Colors.blue);
+                    },),
+
+                ),
+                Text("Md. Shah Sultan Rubel", style: TextStyle(color: Colors.blue),),
+                Text("(Apps Developer)", style: TextStyle(color: Colors.blue, fontSize: 14),),
+              ],
+            )),
+
+            Column(
+              children: [
+                ListTile(
+                  tileColor: Colors.blue,
+
+                  onTap: (){
+                    Navigator.pop(context); //This function work for back purpose
+                  },
+                  leading: Icon(Icons.home, color: Colors.black,),
+                  title: Text("Home", style: TextStyle(color: Colors.black),),
+                  subtitle: Text("Details here", style: TextStyle(color: Colors.black),),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded, color: Colors.black,),
+                ),
+
+                ListTile(
+                  leading: Icon(Icons.shopping_cart_checkout),
+                  title: Text("Shopping Cart"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.browse_gallery,),
+                  title: Text("Browse Activity"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.data_exploration),
+                  title: Text("Data Check"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.share),
+                  title: Text("Share Anywhere"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.delete_forever),
+                  title: Text("Delete"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.logout),
+                  title: Text("Logout"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.home),
+                  title: Text("Home"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+                ListTile(
+                  leading: Icon(Icons.home),
+                  title: Text("Home"),
+                  subtitle: Text("Click here for details!"),
+                  trailing: Icon(Icons.arrow_forward_ios_rounded),
+                ),
+              ],
+            )
+          ],
+        ),
+      ), //Left Side
+
+      appBar: AppBar(
+        iconTheme: IconThemeData(color: Colors.white),// Drawer color change
+        backgroundColor: Colors.blue,
+        title: Center(child: Text("Newone", style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.normal),)),
+      ),
+
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            SizedBox(
+              height: 40,
+              width: double.infinity,
+              child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.blue,
+                      foregroundColor: Colors.white
+                  ),
+                  onPressed: (){},
+                  child: Text("Order")),
+
+            ), //Button 1
+
+            TextButton(onPressed: (){}, child: Text("Sign up")), //TextButton 2
+            OutlinedButton(onPressed: (){
+              Dialogbox(context);
+            }, child: Text("Yes")), //OutlinedButton 3
+
+            InkWell(
+              splashColor: Colors.blue,
+              onTap: (){
+                Dialogbox(context);
+              },
+              child: Text("Hello"),
+            ),
+          ],
+        ),
+      ),
+
+    );
+  }
+  //Function
+  Dialogbox(BuildContext context){
+    showDialog(context: context, builder: (context){
+      return AlertDialog(
+        title: Text("Title"),
+        content: Text("This is a software engineering practice work. Do or die. Mind that Don't give up!"),
+        actions: [
+          OutlinedButton(onPressed: (){
+            Navigator.pop(context);
+          }, child: Text("Yes")),
+
+          OutlinedButton(onPressed: (){
+            Navigator.pop(context);
+          }, child: Text("No")),
+        ],
+      );
+    });
+  }
+}
