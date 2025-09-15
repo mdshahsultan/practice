@@ -187,7 +187,7 @@ class Newone extends StatelessWidget {
       appBar: AppBar(
         iconTheme: IconThemeData(color: Colors.white),// Drawer color change
         backgroundColor: Colors.blue,
-        title: Center(child: Text("Newone", style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.normal),)),
+        title: Center(child: Text("Apps Developer", style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.normal),)),
       ),
 
       body: SingleChildScrollView(
@@ -198,22 +198,24 @@ class Newone extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 TextField(
+                  maxLines: null, //User input er sathe big or small hobe
                   //fonts change korar jonno
                   style: GoogleFonts.poppins(),
                   //number,text, emailAddress etc use korte pari
                   //phone er keyboard kon type hobe seta bolar jonno
-                  keyboardType: TextInputType.text,
+                  keyboardType: TextInputType.text, //KeyboardType user experience better kore
                   decoration: InputDecoration(
                     //surute icon deyar jonno
-                    prefix: Icon(Icons.account_circle),
+                    //prefix: Icon(Icons.account_circle),
                     //ses a icon deyar jonno
                     suffixIcon: Icon(Icons.remove_red_eye),
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(20),
                       borderSide: BorderSide(width:5),
                     ),
-                    hintText: "Enter text or link here!",
-                    //labelText: "Enter text",
+
+                    //hintText: "Enter text or link here!", //hinText bolte user jeno bujte pare akhane ki likte hobe
+                    labelText: "Enter text", //cursor diye click korle text ta upore cole jabe
                   ),
                 ),
 
