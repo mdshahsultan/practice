@@ -2,8 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class Newone extends StatelessWidget {
-  const Newone({super.key});
-
+  Newone({super.key});
+  TextEditingController emailTEController = TextEditingController();
+  GlobalKey <FormState> fromKey = GlobalKey <FormState>();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -194,83 +195,103 @@ class Newone extends StatelessWidget {
         child: Center(
           child: Padding(
             padding: const EdgeInsets.all(8.0),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                TextField(
-                  maxLines: null, //User input er sathe big or small hobe
-                  //fonts change korar jonno
-                  style: GoogleFonts.poppins(),
-                  //number,text, emailAddress etc use korte pari
-                  //phone er keyboard kon type hobe seta bolar jonno
-                  keyboardType: TextInputType.text, //KeyboardType user experience better kore
-                  decoration: InputDecoration(
-                    //surute icon deyar jonno
-                    //prefix: Icon(Icons.account_circle),
-                    //ses a icon deyar jonno
-                    suffixIcon: Icon(Icons.remove_red_eye),
-                    border: OutlineInputBorder(
-                      borderRadius: BorderRadius.circular(20),
-                      borderSide: BorderSide(width:5),
-                    ),
-
-                    //hintText: "Enter text or link here!", //hinText bolte user jeno bujte pare akhane ki likte hobe
-                    labelText: "Enter text", //cursor diye click korle text ta upore cole jabe
-                  ),
-                ),
-
-                // Container(
-                //   height: 500, width: double.infinity,
-                //   color: Colors.white,
-                // ),
-                //
-                // Container(
-                //   height: 500, width: double.infinity,
-                //   color: Colors.white,
-                // ),
-                //google fonts uses formula
-                Text("Md Shah Sultan", style: GoogleFonts.poppins(
-                  fontSize: 24,
-                  fontWeight: FontWeight.w600,
-                  ),),
-
-                SizedBox(
-                  height: 40,
-                  width: double.infinity,
-                  child: ElevatedButton(
-                      style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.blue,
-                          foregroundColor: Colors.white
+            child: Form(
+              key: fromKey,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  TextFormField(
+                    validator: (value){
+                      if(value!.isEmpty){
+                        return "Enter your email";
+                      }
+                    },
+                    controller: emailTEController,
+                    maxLines: null, //User input er sathe big or small hobe
+                    //fonts change korar jonno
+                    style: GoogleFonts.poppins(),
+                    //number,text, emailAddress etc use korte pari
+                    //phone er keyboard kon type hobe seta bolar jonno
+                    keyboardType: TextInputType.text, //KeyboardType user experience better kore
+                    decoration: InputDecoration(
+                      //surute icon deyar jonno
+                      //prefix: Icon(Icons.account_circle),
+                      //ses a icon deyar jonno
+                      suffixIcon: Icon(Icons.remove_red_eye),
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(20),
+                        borderSide: BorderSide(width:5),
                       ),
-                      onPressed: (){},
-                      child: Text("Order")),
 
-                ), //Button 1
+                      //hintText: "Enter text or link here!", //hinText bolte user jeno bujte pare akhane ki likte hobe
+                      labelText: "Enter text", //cursor diye click korle text ta upore cole jabe
+                    ),
+                  ),
 
-                TextButton(onPressed: (){}, child: Text("Sign up")), //TextButton 2
-                OutlinedButton(onPressed: (){
-                  Dialogbox(context);
-                }, child: Text("Yes")), //OutlinedButton 3
+                  // Container(
+                  //   height: 500, width: double.infinity,
+                  //   color: Colors.white,
+                  // ),
+                  //
+                  // Container(
+                  //   height: 500, width: double.infinity,
+                  //   color: Colors.white,
+                  // ),
+//Problem below line, solved it later;
+                  ElevatedButton(onPressed: (){
+                    if(fromKey.currentState!.validate()){
+                      emailTEController.clear();
+                      //Dialogbox(context); //show Dialogbox
+                    };
+                  }, child: const Text("Submit")),
 
-                InkWell(
-                  splashColor: Colors.blue,
-                  onTap: (){
+
+
+                  //google fonts uses formula
+                  Text("Md Shah Sultan", style: GoogleFonts.poppins(
+                    fontSize: 24,
+                    fontWeight: FontWeight.w600,
+                    ),),
+
+                  SizedBox(
+                    height: 40,
+                    width: double.infinity,
+                    child: ElevatedButton(
+                        style: ElevatedButton.styleFrom(
+                            backgroundColor: Colors.blue,
+                            foregroundColor: Colors.white
+                        ),
+                        onPressed: (){},
+                        child: Text("Order")),
+
+                  ), //Button 1
+
+                  TextButton(onPressed: (){}, child: Text("Sign up")), //TextButton 2
+                  OutlinedButton(onPressed: (){
                     Dialogbox(context);
-                  },
-                  child: Text("Hello"),
-                ),
-              ],
+                  }, child: Text("Yes")), //OutlinedButton 3
+
+                  InkWell(
+                    splashColor: Colors.blue,
+                    onTap: (){
+                      Dialogbox(context);
+                    },
+                    child: Text("Hello"),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
       ),
 
       floatingActionButton: FloatingActionButton(
-        backgroundColor: Colors.white54,
+        backgroundColor: Colors.blue,
+        foregroundColor: Colors.white,
         onPressed: (){
           //bottom theke akta dialouge box open hobe
           showModalBottomSheet(
-            isScrollControlled: true, // container bolo hole Scroll korar jonno true korte hobe
+            isScrollControlled: true, // container boro hole Scroll korar jonno true korte hobe
               context: context,
               builder: (context){
             return Container(
@@ -279,25 +300,9 @@ class Newone extends StatelessWidget {
           });
         }, child: Icon(Icons.add),
       ),
+      floatingActionButtonLocation: FloatingActionButtonLocation.miniCenterFloat, //Button Start With Center
 
     );
   }
-  //Function
-  Dialogbox(BuildContext context){
-    showDialog(context: context, builder: (context){
-      return AlertDialog(
-        title: Text("Title"),
-        content: Text("This is a software engineering practice work. Do or die. Mind that Don't give up!"),
-        actions: [
-          OutlinedButton(onPressed: (){
-            Navigator.pop(context);
-          }, child: Text("Yes")),
 
-          OutlinedButton(onPressed: (){
-            Navigator.pop(context);
-          }, child: Text("No")),
-        ],
-      );
-    });
-  }
 }
