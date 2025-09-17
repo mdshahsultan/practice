@@ -237,7 +237,7 @@ class Newone extends StatelessWidget {
                   //   height: 500, width: double.infinity,
                   //   color: Colors.white,
                   // ),
-//Problem below line, solved it later;
+
                   ElevatedButton(onPressed: (){
                     if(fromKey.currentState!.validate()){
                       emailTEController.clear();
