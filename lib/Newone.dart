@@ -106,10 +106,17 @@ class Newone extends StatelessWidget {
               children: [
                 ClipRRect( //3 ClipRRect - 
                   borderRadius: BorderRadius.circular(500),
-                  child: Image.network("https://scontent.fdac41-1.fna.fbcdn.net/v/t39.30808-1/538967165_2222324954861049_2002380899027721304_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeEMOT1QoLDWea2yqvb4FnMwcqZWXvbl2bJyplZe9uXZss46mw1Zm8BctGgyC4flILFuxD7lZGC11JTtOQgTvSzq&_nc_ohc=5ogd_xpwt5YQ7kNvwHBVmkg&_nc_oc=AdkqAEoKfWbOqf_wrzs64XRgPQkP9Vl-KkjluTRB98lfB--3flXgixlkkk_QEHD9KV4&_nc_zt=24&_nc_ht=scontent.fdac41-1.fna&_nc_gid=59WOr4wnHrNpdOPo-LNG4A&oh=00_AfblyRH2b8UcVuvwIet83v7_qEOIP7xyv0mA2P7At1pl5A&oe=68CB7FB9",
+                  child:
+
+                  Image.asset("assets/images/rubel.jpg",
                   height: 100, errorBuilder: (_,__,___){
                     return Icon(Icons.image, size: 90,color: Colors.blue);
                     },),
+
+                  // Image.network("https://scontent.fdac41-1.fna.fbcdn.net/v/t39.30808-1/538967165_2222324954861049_2002380899027721304_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeEMOT1QoLDWea2yqvb4FnMwcqZWXvbl2bJyplZe9uXZss46mw1Zm8BctGgyC4flILFuxD7lZGC11JTtOQgTvSzq&_nc_ohc=5ogd_xpwt5YQ7kNvwHBVmkg&_nc_oc=AdkqAEoKfWbOqf_wrzs64XRgPQkP9Vl-KkjluTRB98lfB--3flXgixlkkk_QEHD9KV4&_nc_zt=24&_nc_ht=scontent.fdac41-1.fna&_nc_gid=59WOr4wnHrNpdOPo-LNG4A&oh=00_AfblyRH2b8UcVuvwIet83v7_qEOIP7xyv0mA2P7At1pl5A&oe=68CB7FB9",
+                  // height: 100, errorBuilder: (_,__,___){
+                  //   return Icon(Icons.image, size: 90,color: Colors.blue);
+                  //   },),
 
                 ),
                 Text("Md. Shah Sultan Rubel", style: TextStyle(color: Colors.blue),),
@@ -268,13 +275,13 @@ class Newone extends StatelessWidget {
 
                   TextButton(onPressed: (){}, child: Text("Sign up")), //TextButton 2
                   OutlinedButton(onPressed: (){
-                    Dialogbox(context);
+                    //Dialogbox(context);
                   }, child: Text("Yes")), //OutlinedButton 3
 
                   InkWell(
                     splashColor: Colors.blue,
                     onTap: (){
-                      Dialogbox(context);
+                      //Dialogbox(context);
                     },
                     child: Text("Hello"),
                   ),
