@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:my_frist_project/Drawerpractice.dart';
 import 'package:my_frist_project/Newone.dart';
+import 'package:my_frist_project/screen1.dart';
 import 'package:my_frist_project/screen3.dart';
-import 'HomeScreen2.dart';
 
 main (){
   runApp(MyFirstApp());
@@ -19,7 +19,7 @@ class MyFirstApp extends StatelessWidget {
       // theme: ThemeData(
       //   useMaterial3: true,
       // ),
-      home: Newone(),
+      home: Screen1(),
     );
   }
 }
