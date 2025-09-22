@@ -17,6 +17,7 @@ class _Screen1State extends State<Screen1> {
         title: Center(child: Text("Screen1", style: TextStyle(color: Colors.white),)),
       ),
 
+      //Code for Row Practice
       body: SingleChildScrollView(
         scrollDirection: Axis.horizontal,
         child: SizedBox(
@@ -78,11 +79,6 @@ class _Screen1State extends State<Screen1> {
           ),
         ),
       ),
-
-
-
-
-
 
       //Code For Column Practice
       // body: SingleChildScrollView(
