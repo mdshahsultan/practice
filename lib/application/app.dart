@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:my_frist_project/screen/builder_screen.dart';
-import 'package:my_frist_project/screen/home_screen.dart';
-import 'package:my_frist_project/screen/home_screen2.dart';
+import 'package:my_frist_project/others/builder_screen.dart';
+import 'package:my_frist_project/others/home_screen.dart';
+import 'package:my_frist_project/screen/home_screen6.dart';
+import 'package:my_frist_project/others/home_screen2.dart';
 
 
 class MyFirstApp extends StatelessWidget {
@@ -16,7 +17,7 @@ class MyFirstApp extends StatelessWidget {
       // theme: ThemeData(
       //   useMaterial3: true,
       // ),
-      home: BuilderScreen(),
+      home: HomeScreen19(),
       themeMode: ThemeMode.light,
 
       theme: ThemeData(
