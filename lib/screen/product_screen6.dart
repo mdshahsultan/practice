@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:my_frist_project/screen/home_screen6.dart';
+import 'package:my_frist_project/screen/user_list_screen.dart';
 
 class ProductScreen extends StatelessWidget {
   const ProductScreen({super.key});
@@ -10,17 +10,18 @@ class ProductScreen extends StatelessWidget {
       appBar: AppBar(
         title: Center(child: Text("Product Screen", style: TextStyle(color: Colors.white),)),
       ),
-      body: Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        crossAxisAlignment: CrossAxisAlignment.center,
+      body: Column(
         children: [
           Center(child: ElevatedButton(onPressed: (){
             Navigator.pop(context);
-          }, child: Text("Next Page"),),),
-          SizedBox(width: 10,),
+          }, child: Text("Back"),),),
+
+          //SizedBox(height: 10,),
+
           Center(child: ElevatedButton(onPressed: (){
-            Navigator.pop(context);
-          }, child: Text("Previous Page"),),),
+            Navigator.pushReplacement(context, MaterialPageRoute(builder: (context) => UserListScreen()));
+          }, child: Text("Next Page"),),),
+
         ],
       ),
     );

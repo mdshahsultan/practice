@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:my_frist_project/screen/product_screen6.dart';
 
-class HomeScreen19 extends StatelessWidget {
-  const HomeScreen19({super.key});
+class HomeScreen6 extends StatelessWidget {
+  const HomeScreen6({super.key});
 
   @override
   Widget build(BuildContext context) {
